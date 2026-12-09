@@ -1,0 +1,78 @@
+/*
+ * Design tokens — mismos nombres que las Variables de Figma (archivo "Design-system-React").
+ * Cada variable de Figma tiene su code syntax WEB = var(--nombre), así que Dev Mode
+ * muestra exactamente estos nombres.
+ *
+ * Colección "Color" → modos Light / Dark  ([data-theme="dark"])
+ * Colección "Spacing" y "Radius" → un solo modo
+ */
+
+:root,
+[data-theme='light'] {
+  /* bg */
+  --bg-default: #ffffff;
+  --bg-subtle: #f9fafb;
+  --bg-primary: #4f46e5;
+  --bg-primary-hover: #4338ca;
+  --bg-secondary: #f3f4f6;
+  --bg-secondary-hover: #e5e7eb;
+  --bg-danger: #dc2626;
+  --bg-neutral-subtle: #f3f4f6;
+  --bg-info-subtle: #eef2ff;
+  --bg-success-subtle: #f0fdf4;
+  --bg-warning-subtle: #fffbeb;
+  --bg-danger-subtle: #fef2f2;
+  /* text */
+  --text-default: #111827;
+  --text-muted: #6b7280;
+  --text-on-primary: #ffffff;
+  --text-info: #4338ca;
+  --text-success: #16a34a;
+  --text-warning: #d97706;
+  --text-danger: #dc2626;
+  /* border */
+  --border-default: #e5e7eb;
+  --border-strong: #d1d5db;
+  --border-focus: #6366f1;
+  --border-danger: #ef4444;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg-default: #111827;
+  --bg-subtle: #1f2937;
+  --bg-primary: #6366f1;
+  --bg-primary-hover: #4f46e5;
+  --bg-secondary: #374151;
+  --bg-secondary-hover: #1f2937;
+  --bg-danger: #ef4444;
+  --bg-neutral-subtle: #1f2937;
+  --bg-info-subtle: #312e81;
+  --bg-success-subtle: #14532d;
+  --bg-warning-subtle: #78350f;
+  --bg-danger-subtle: #7f1d1d;
+  --text-default: #f9fafb;
+  --text-muted: #d1d5db;
+  --text-on-primary: #ffffff;
+  --text-info: #a5b4fc;
+  --text-success: #86efac;
+  --text-warning: #fcd34d;
+  --text-danger: #fca5a5;
+  --border-default: #374151;
+  --border-strong: #6b7280;
+  --border-focus: #a5b4fc;
+  --border-danger: #fca5a5;
+  color-scheme: dark;
+}
+
+:root {
+  /* Spacing (Figma: spacing/0 … spacing/8). Tailwind usa la misma escala: p-4 = 16px */
+  --spacing-0: 0px;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+}
